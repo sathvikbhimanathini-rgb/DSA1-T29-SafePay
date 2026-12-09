@@ -1,4 +1,3 @@
-<img width="690" height="238" alt="image" src="https://github.com/user-attachments/assets/40e85c43-0a23-46ba-b65f-79a4fabe7167" /># DSA1-T29-SafePay
 
 ## Team Members Names with ID Numbers:
 1. 2620090092 - Sathvik
