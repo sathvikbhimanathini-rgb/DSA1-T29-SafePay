@@ -87,7 +87,7 @@ Each module follows these steps:
 | Component | Status |
 |---|---|
 | Project Abstract | Completed |
-| Data Generator | Pending |
+| Data Generator | Comlpleted |
 | M1 – Hashing | Pending |
 | M2 – Recursion | Pending |
 | M3 – Sliding Window | Planned |
