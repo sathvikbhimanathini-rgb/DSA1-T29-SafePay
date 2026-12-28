@@ -2,7 +2,7 @@
 
 ## Project Information
 
-- **Subject:** Data Structures and Algorithms 1
+- **Subject:** Data Structures and Algorithms 1 (26SC1203E)
 - **Academic Year:** 2026–27
 - **Project Batch:** 29
 - **Faculty:** Dr. Nallabothu Shivakrishna
@@ -10,35 +10,38 @@
 
 ## Team Members
 
-| Name | University ID | Branch |
-|---|---|---|
-| Sathvik | 2620090092 | CS & IT |
-| Aryan | 2620080033 | AI & DS |
-| Lohith | 2620030635 | CSE |
+| Name    | University ID | Branch  |
+| ------- | ------------- | ------- |
+| Sathvik | 2620090092    | CS & IT |
+| Aryan   | 2620080033    | AI & DS |
+| Lohith  | 2620030635    | CSE     |
 
 ## Project Abstract
 
-SafePay: UPI Fraud Monitor is a Java-based system designed to detect suspicious Unified Payments Interface (UPI) transactions.
+SafePay: UPI Fraud Monitor is a Java-based system designed to identify suspicious Unified Payments Interface (UPI) transaction patterns using fundamental Data Structures and Algorithms.
 
-The project identifies duplicate payments, unusual transfer activities, circular money movements and high-risk transactions using fundamental Data Structures and Algorithms.
+The project identifies duplicate transactions, transfer combinations matching flagged amounts, consecutive transactions with exact-value totals, rapid spending bursts, transactions within specified time ranges and rolling maximum transaction amounts.
 
-The system implements six DSA techniques, comparing brute-force and optimized approaches through Big-O analysis, execution time and memory usage.
+The system implements six DSA techniques, comparing brute-force and optimized approaches through Big-O analysis, operation counts, execution time and space complexity.
+
+Synthetic transaction data is generated using a deterministic Linear Congruential Generator (LCG), ensuring reproducible datasets for testing and performance evaluation.
 
 ## DSA Modules
 
-| Module | DSA Technique | Application |
-|---|---|---|
-| M1 | Hashing | Duplicate payment and blacklist detection |
-| M2 | Recursion | Tracing chains of linked transfers |
-| M3 | Sliding Window | Detecting rapid and repeated transfers |
-| M4 | Heap | Ranking high-risk transactions |
-| M5 | Binary Search | Searching transactions by time or amount |
-| M6 | Graph Traversal | Detecting circular money movements |
+| Module | DSA Technique             | Application                                      | Target Complexity |
+| ------ | ------------------------- | ------------------------------------------------ | ----------------- |
+| M1     | Counting and Hashing       | Duplicate transaction detection                  | O(n)              |
+| M2     | Recursion and Backtracking | Transfer combinations matching a flagged amount  | O(2^n)            |
+| M3     | Prefix Sums and Hashing    | Consecutive transactions matching an exact amount | O(n)              |
+| M4     | Sliding Window            | Shortest transaction burst reaching Rs. 50,000   | O(n)              |
+| M5     | Binary Search             | Counting transactions within a time range        | O(log n)          |
+| M6     | Monotonic Deque            | Rolling maximum transaction amount per account    | O(n)              |
+
 
 ## Project Structure
 
-```text
-SafePay/
+```
+DSA1-T29-SafePay/
 │
 ├── README.md
 ├── Abstract.docx
@@ -51,13 +54,13 @@ SafePay/
 │
 ├── m2-recursion/
 │
-├── m3-sliding-window/
+├── m3-prefix-sums/
 │
-├── m4-heap/
+├── m4-sliding-window/
 │
 ├── m5-binary-search/
 │
-├── m6-graph-traversal/
+├── m6-deque/
 │
 ├── integration/
 │
@@ -66,10 +69,11 @@ SafePay/
 
 ## Technologies Used
 
-- Programming Language: Java
-- Version Control: Git
-- Repository Hosting: GitHub
-- Concepts: Data Structures and Algorithms
+- **Programming Language:** Java (Java 11 compatible)
+- **Version Control:** Git
+- **Repository Hosting:** GitHub
+- **Data Generation:** Linear Congruential Generator (LCG)
+- **Concepts:** Data Structures and Algorithms
 
 ## Implementation Approach
 
@@ -78,29 +82,34 @@ Each module follows these steps:
 1. Problem identification.
 2. Brute-force implementation.
 3. Optimized implementation.
-4. Test case execution.
+4. Automated test case execution.
 5. Time and space complexity analysis.
-6. Performance comparison.
+6. Performance comparison using operation counts.
+7. Documentation and integration.
 
 ## Project Progress
 
-| Component | Status |
-|---|---|
-| Project Abstract | Completed |
-| Data Generator | Comlpleted |
-| M1 – Hashing | Pending |
-| M2 – Recursion | Pending |
-| M3 – Sliding Window | Planned |
-| M4 – Heap | Planned |
-| M5 – Binary Search | Planned |
-| M6 – Graph Traversal | Planned |
-| Integration | Planned |
-| Final Report | Planned |
+| Component                    | Status    |
+| ---------------------------- | --------- |
+| Project Abstract             | Completed |
+| Data Generator               | Completed |
+| M1 – Counting and Hashing    | Pending   |
+| M2 – Recursion and Backtracking | Pending |
+| M3 – Prefix Sums             | Planned   |
+| M4 – Sliding Window          | Planned   |
+| M5 – Binary Search           | Planned   |
+| M6 – Monotonic Deque         | Planned   |
+| Automated Testing            | Planned   |
+| Performance Measurements     | Planned   |
+| Integration                  | Planned   |
+| Final Report                 | Planned   |
 
 ## Expected Outcome
 
 The project aims to demonstrate how fundamental Data Structures and Algorithms can be applied to a real-world financial problem.
 
-By comparing brute-force and optimized approaches, SafePay demonstrates how efficient algorithms can improve transaction monitoring and help identify potentially fraudulent activities.
+By comparing brute-force and optimized approaches, SafePay demonstrates how efficient algorithms can improve transaction monitoring, reduce computational costs and assist in identifying potentially suspicious financial activities.
 
-**Note:** SafePay is an educational prototype and is not intended for actual banking or financial transactions.
+The final system will integrate all six DSA modules into a unified program with reproducible datasets, automated tests and performance comparisons.
+
+**Note:** SafePay is an educational prototype that uses synthetic transaction data and is not intended for actual banking or financial transactions.
