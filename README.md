@@ -51,7 +51,8 @@ DSA1-T29-SafePay/
 ├── data/
 │
 ├── m1-hashing/
-│
+│   ├── M1Hashing.java
+│   └── NOTES.md
 ├── m2-recursion/
 │
 ├── m3-prefix-sums/
@@ -93,7 +94,7 @@ Each module follows these steps:
 | ---------------------------- | --------- |
 | Project Abstract             | Completed |
 | Data Generator               | Completed |
-| M1 – Counting and Hashing    | Pending   |
+| M1 – Counting and Hashing    | Completed   |
 | M2 – Recursion and Backtracking | Pending |
 | M3 – Prefix Sums             | Planned   |
 | M4 – Sliding Window          | Planned   |
