@@ -45,15 +45,22 @@ DSA1-T29-SafePay/
 │
 ├── README.md
 ├── Abstract.docx
-├── Presentation.pptx
 ├── .gitignore
 │
 ├── data/
+│   ├── DataGenerator.java
+│   └── transactions.csv
 │
 ├── m1-hashing/
 │   ├── M1Hashing.java
 │   └── NOTES.md
+│
 ├── m2-recursion/
+│   ├── Backtracking.java
+│   ├── BruteForce.java
+│   ├── Main.java
+│   ├── NOTES.md
+│   └── Tests.java
 │
 ├── m3-prefix-sums/
 │
