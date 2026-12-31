@@ -63,6 +63,11 @@ DSA1-T29-SafePay/
 │   └── Tests.java
 │
 ├── m3-prefix-sums/
+|   ├── BruteForce.java
+│   ├── Main.java
+│   ├── NOTES.md
+│   ├── PrefixSumHashing..java
+│   └── Tests.java
 │
 ├── m4-sliding-window/
 │
@@ -103,7 +108,7 @@ Each module follows these steps:
 | Data Generator               | Completed |
 | M1 – Counting and Hashing    | Completed   |
 | M2 – Recursion and Backtracking | Completed |
-| M3 – Prefix Sums             | Planned   |
+| M3 – Prefix Sums             | Completed   |
 | M4 – Sliding Window          | Planned   |
 | M5 – Binary Search           | Planned   |
 | M6 – Monotonic Deque         | Planned   |
