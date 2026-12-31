@@ -95,7 +95,7 @@ Each module follows these steps:
 | Project Abstract             | Completed |
 | Data Generator               | Completed |
 | M1 – Counting and Hashing    | Completed   |
-| M2 – Recursion and Backtracking | Pending |
+| M2 – Recursion and Backtracking | Completed |
 | M3 – Prefix Sums             | Planned   |
 | M4 – Sliding Window          | Planned   |
 | M5 – Binary Search           | Planned   |
